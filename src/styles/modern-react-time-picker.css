@@ -20,14 +20,14 @@ input:focus {
    outline: none;
 }
 
-.react-ios-time-picker {
+.modern-react-time-picker {
    margin-bottom: 50px;
    border-radius: 12px;
    overflow: hidden;
    box-shadow: 0 11px 15px #0005;
 }
 
-.react-ios-time-picker-transition {
+.modern-react-time-picker-transition {
    animation: fade-in 150ms ease-out;
 }
 
@@ -42,7 +42,7 @@ input:focus {
    }
 }
 
-.react-ios-time-picker-container {
+.modern-react-time-picker-container {
    display: flex;
    justify-content: center;
    position: relative;
@@ -56,7 +56,7 @@ input:focus {
     0 24px 38px 3px rgb(0 0 0 / 14%), 0 9px 46px 8px rgb(0 0 0 / 12%); */
 }
 
-.react-ios-time-picker-hour {
+.modern-react-time-picker-hour {
    position: relative;
    width: 50px;
    overflow: hidden;
@@ -64,7 +64,7 @@ input:focus {
    margin-right: 5px;
 }
 
-.react-ios-time-picker-minute {
+.modern-react-time-picker-minute {
    position: relative;
    width: 50px;
    overflow: hidden;
@@ -72,22 +72,22 @@ input:focus {
    margin-left: 5px;
 }
 
-.react-ios-time-picker-hour-format {
+.modern-react-time-picker-hour-format {
    position: relative;
    width: 40px;
    overflow: hidden;
    z-index: 100;
 }
 
-.react-ios-time-picker-fast {
+.modern-react-time-picker-fast {
    transition: transform 700ms cubic-bezier(0.13, 0.67, 0.01, 0.94);
 }
 
-.react-ios-time-picker-slow {
+.modern-react-time-picker-slow {
    transition: transform 600ms cubic-bezier(0.13, 0.67, 0.01, 0.94);
 }
 
-.react-ios-time-picker-selected-overlay {
+.modern-react-time-picker-selected-overlay {
    position: absolute;
    border-radius: 6px;
    background-color: #2c2c2f;
@@ -99,7 +99,7 @@ input:focus {
    /* box-shadow: inset 0px 0px 2px 0px rgba(255, 159, 10, 0.3); */
 }
 
-.react-ios-time-picker-top-shadow {
+.modern-react-time-picker-top-shadow {
    position: absolute;
    top: 0;
    width: 100%;
@@ -107,7 +107,7 @@ input:focus {
    background: linear-gradient(180deg, #0009 0%, #1c1c1c 100%);
 }
 
-.react-ios-time-picker-bottom-shadow {
+.modern-react-time-picker-bottom-shadow {
    position: absolute;
    bottom: 0;
    width: 100%;
@@ -115,7 +115,7 @@ input:focus {
    background: linear-gradient(0deg, #0009 0%, hsla(0, 0%, 11%, 1) 100%);
 }
 
-.react-ios-time-picker-cell-hour {
+.modern-react-time-picker-cell-hour {
    width: 100%;
    text-align: center;
    display: flex;
@@ -124,7 +124,7 @@ input:focus {
    user-select: none;
    transition: all 100ms linear;
 }
-.react-ios-time-picker-cell-minute {
+.modern-react-time-picker-cell-minute {
    width: 100%;
    text-align: center;
    display: flex;
@@ -133,7 +133,7 @@ input:focus {
    user-select: none;
    transition: all 100ms linear;
 }
-.react-ios-time-picker-cell-hour-format {
+.modern-react-time-picker-cell-hour-format {
    width: 100%;
    text-align: center;
    display: flex;
@@ -143,7 +143,7 @@ input:focus {
    transition: all 100ms linear;
 }
 
-.react-ios-time-picker-cell-inner-hour {
+.modern-react-time-picker-cell-inner-hour {
    width: fit-content;
    height: 100%;
    transition: all 100ms linear;
@@ -159,7 +159,7 @@ input:focus {
    padding: 0 10px;
 }
 
-.react-ios-time-picker-cell-inner-hour-format {
+.modern-react-time-picker-cell-inner-hour-format {
    width: fit-content;
    height: 100%;
    transition: all 100ms linear;
@@ -175,7 +175,7 @@ input:focus {
    padding: 0 10px;
 }
 
-.react-ios-time-picker-cell-inner-minute {
+.modern-react-time-picker-cell-inner-minute {
    width: fit-content;
    height: 100%;
    transition: all 100ms linear;
@@ -191,25 +191,25 @@ input:focus {
    padding: 0 10px;
 }
 
-.react-ios-time-picker-cell-inner-hour:hover,
-.react-ios-time-picker-cell-inner-minute:hover,
-.react-ios-time-picker-cell-inner-hour-format:hover {
+.modern-react-time-picker-cell-inner-hour:hover,
+.modern-react-time-picker-cell-inner-minute:hover,
+.modern-react-time-picker-cell-inner-hour-format:hover {
    background-color: #ff9d0ac9;
    color: white;
 }
 
-.react-ios-time-picker-cell-inner-selected {
+.modern-react-time-picker-cell-inner-selected {
    /* font-weight: 500; */
    color: #f7f7f7;
    font-size: 16px;
 }
 
-.react-ios-time-picker-cell-inner-hour-format-selected {
+.modern-react-time-picker-cell-inner-hour-format-selected {
    font-weight: 400;
    color: #f7f7f7;
 }
 
-.react-ios-time-picker-btn-container {
+.modern-react-time-picker-btn-container {
    position: relative;
    display: flex;
    justify-content: space-between;
@@ -218,7 +218,7 @@ input:focus {
    z-index: 100;
 }
 
-.react-ios-time-picker-btn {
+.modern-react-time-picker-btn {
    padding: 10px 15px;
    font-size: 13px;
    color: #fe9f06;
@@ -227,16 +227,16 @@ input:focus {
    z-index: 1;
 }
 
-.react-ios-time-picker-btn:hover {
+.modern-react-time-picker-btn:hover {
    opacity: 0.6;
 }
 
-.react-ios-time-picker-btn-cancel {
+.modern-react-time-picker-btn-cancel {
    font-size: 12px;
    font-weight: 300;
 }
 
-.react-ios-time-picker-popup {
+.modern-react-time-picker-popup {
    position: fixed;
    top: 0;
    bottom: 0;
@@ -248,7 +248,7 @@ input:focus {
    z-index: 99998;
 }
 
-.react-ios-time-picker-popup-overlay {
+.modern-react-time-picker-popup-overlay {
    position: fixed;
    top: 0;
    bottom: 0;
@@ -256,14 +256,14 @@ input:focus {
    right: 0;
 }
 
-.react-ios-time-picker-input {
+.modern-react-time-picker-input {
    cursor: text;
    padding: 5px 10px;
    border-radius: 5px;
    border: 1px solid #0005;
 }
 
-.react-ios-time-picker-colon {
+.modern-react-time-picker-colon {
    display: flex;
    justify-content: center;
    align-items: center;
@@ -274,12 +274,16 @@ input:focus {
    font-weight: 600;
 }
 
-.react-ios-time-picker-cell-inner-hidden {
+.modern-react-time-picker-cell-inner-hidden {
    opacity: 0;
    visibility: hidden;
    pointer-events: none;
 }
 
-.react-ios-time-picker-hour-format-transition {
+.modern-react-time-picker-hour-format-transition {
    transition: transform 100ms ease-out;
+}
+
+.modern-react-time-picker-hour-12hour-format {
+   margin-right: 0;
 }

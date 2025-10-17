@@ -66,33 +66,33 @@ function TimePickerSelection({
    };
 
    return (
-      <div className="react-ios-time-picker  react-ios-time-picker-transition">
+      <div className="modern-react-time-picker  modern-react-time-picker-transition">
          {controllers && (
-            <div className="react-ios-time-picker-btn-container">
+            <div className="modern-react-time-picker-btn-container">
                <button
-                  className="react-ios-time-picker-btn react-ios-time-picker-btn-cancel"
+                  className="modern-react-time-picker-btn modern-react-time-picker-btn-cancel"
                   onClick={handleCancel}
                >
                   {cancelButtonText}
                </button>
-               <button className="react-ios-time-picker-btn" onClick={handleSave}>
+               <button className="modern-react-time-picker-btn" onClick={handleSave}>
                   {saveButtonText}
                </button>
             </div>
          )}
          <div
-            className="react-ios-time-picker-container"
+            className="modern-react-time-picker-container"
             style={{ height: `${height * 5 + 40}px` }}
          >
             <div
-               className="react-ios-time-picker-selected-overlay"
+               className="modern-react-time-picker-selected-overlay"
                style={{
                   top: `${height * 2 + 20}px`,
                   height: `${height}px`,
                }}
             />
             <HourWheel {...params} />
-            {seperator && <div className="react-ios-time-picker-colon">:</div>}
+            {seperator && <div className="modern-react-time-picker-colon">:</div>}
             <MinuteWheel {...params} />
             {use12Hours && <HourFormat {...params} />}
          </div>

@@ -201,8 +201,8 @@ function HourWheel({ height, value, setValue, use12Hours }) {
 
    return (
       <div
-         className={`react-ios-time-picker-hour ${
-            use12Hours && 'react-ios-time-picker-hour-12hour-format'
+         className={`modern-react-time-picker-hour ${
+            use12Hours && 'modern-react-time-picker-hour-12hour-format'
          }`}
          onMouseDown={handleMouseDown}
          onMouseUp={handleMouseUp}
@@ -217,8 +217,8 @@ function HourWheel({ height, value, setValue, use12Hours }) {
          {/* <PickerEffects height={height} /> */}
          <div
             ref={mainListRef}
-            className={`${isFastCondition === true && 'react-ios-time-picker-fast'} ${
-               isSlowCondition === true && 'react-ios-time-picker-slow'
+            className={`${isFastCondition === true && 'modern-react-time-picker-fast'} ${
+               isSlowCondition === true && 'modern-react-time-picker-slow'
             }`}
             onTransitionEnd={handleTransitionEnd}
             style={{ transform: `translateY(${currentTranslatedValue}px)` }}
@@ -226,13 +226,13 @@ function HourWheel({ height, value, setValue, use12Hours }) {
             {hours.map((hourObj, index) => (
                <div
                   key={index}
-                  className="react-ios-time-picker-cell-hour"
+                  className="modern-react-time-picker-cell-hour"
                   style={{ height: `${height}px` }}
                >
                   <div
-                     className={`react-ios-time-picker-cell-inner-hour${
-                        hourObj.selected ? ' react-ios-time-picker-cell-inner-selected' : ''
-                     }${hourObj?.hidden ? ' react-ios-time-picker-cell-inner-hidden' : ''}`}
+                     className={`modern-react-time-picker-cell-inner-hour${
+                        hourObj.selected ? ' modern-react-time-picker-cell-inner-selected' : ''
+                     }${hourObj?.hidden ? ' modern-react-time-picker-cell-inner-hidden' : ''}`}
                      onClick={handleClickToSelect}
                      data-translated-value={hourObj.translatedValue}
                   >

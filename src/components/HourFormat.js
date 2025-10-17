@@ -191,7 +191,7 @@ function HourFormat({ height, value, setValue, onAmPmChange, setHourFormat, hour
 
    return (
       <div
-         className="react-ios-time-picker-hour-format"
+         className="modern-react-time-picker-hour-format"
          onMouseDown={handleMouseDown}
          onMouseUp={handleMouseUp}
          onMouseMove={handleMouseMove}
@@ -205,20 +205,20 @@ function HourFormat({ height, value, setValue, onAmPmChange, setHourFormat, hour
          {/* <PickerEffects height={height} /> */}
          <div
             ref={mainListRef}
-            className={`${showFinalTranslate && 'react-ios-time-picker-hour-format-transition'}`}
+            className={`${showFinalTranslate && 'modern-react-time-picker-hour-format-transition'}`}
             onTransitionEnd={handleTransitionEnd}
             style={{ transform: `translateY(${currentTranslatedValue}px)` }}
          >
             {hours.map((hourObj, index) => (
                <div
                   key={index}
-                  className="react-ios-time-picker-cell-hour"
+                  className="modern-react-time-picker-cell-hour"
                   style={{ height: `${height}px` }}
                >
                   <div
-                     className={`react-ios-time-picker-cell-inner-hour-format${
+                     className={`modern-react-time-picker-cell-inner-hour-format${
                         hourObj.selected
-                           ? ' react-ios-time-picker-cell-inner-hour-format-selected'
+                           ? ' modern-react-time-picker-cell-inner-hour-format-selected'
                            : ''
                      }`}
                      onClick={handleClickToSelect}

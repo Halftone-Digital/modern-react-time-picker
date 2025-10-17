@@ -1,6 +1,6 @@
-[![npm](https://img.shields.io/npm/v/react-ios-time-picker)](https://www.npmjs.com/package/react-ios-time-picker) ![downloads](https://img.shields.io/npm/dt/react-ios-time-picker?color=blue&logo=npm&logoColor=blue)
+[![npm](https://img.shields.io/npm/v/modern-react-time-picker)](https://www.npmjs.com/package/modern-react-time-picker) ![downloads](https://img.shields.io/npm/dt/modern-react-time-picker?color=blue&logo=npm&logoColor=blue)
 
-# React ios time picker
+# Modern React Time Picker
 
 ![React-ios-time-picker demo](https://res.cloudinary.com/emdpro/image/upload/v1661245249/demo_bcmzme.gif)
 
@@ -12,7 +12,7 @@ A modern time picker for your next React app.
 ## install
 
 ```
-npm install react-ios-time-picker
+npm install modern-react-time-picker
 ```
 
 ## Usage
@@ -23,7 +23,7 @@ npm install react-ios-time-picker
 
 ```js
 import React, { useState } from 'react';
-import { TimePicker } from 'react-ios-time-picker';
+import { TimePicker } from 'modern-react-time-picker';
 
 export default const  MyApp = () => {
    const [value, setValue] = useState('10:00');
@@ -46,7 +46,7 @@ export default const  MyApp = () => {
 
 ```js
 import React, { useState } from 'react';
-import { TimePicker } from 'react-ios-time-picker';
+import { TimePicker } from 'modern-react-time-picker';
 
 export default const  MyApp = () => {
    const [value, setValue] = useState('10:00 AM');
@@ -92,8 +92,8 @@ export default const  MyApp = () => {
 ## Contributions Welcome!
 
 ```shell
-git clone https://github.com/MEddarhri/react-ios-time-picker
-cd react-ios-time-picker
+git clone https://github.com/Halftone-Digital/modern-react-time-picker
+cd modern-react-time-picker
 ```
 
 ## License
